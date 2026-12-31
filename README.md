@@ -30,7 +30,7 @@ I enjoy turning simple ideas into working web applications that people can actua
 
 ## 🌐 Socials
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)]([https://instagram.com/YOUR_USERNAME](https://www.instagram.com/tanmayyyy.04/))
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)]([https://www.instagram.com/tanmayyyy.04/])
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)]([https://linkedin.com/in/YOUR_USERNAME](https://www.linkedin.com/in/tanmay-tamgadge-9a0ab2239/))
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanmaytamgadge80@gmail.com)
 
